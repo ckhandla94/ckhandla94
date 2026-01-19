@@ -5,8 +5,8 @@ Building scalable SaaS platforms, admin portals & APIs
 ---
 
 ### 🚀 What I Do
-- Design & build **multi-tenant SaaS platforms**
-- Architect **NestJS + PostgreSQL + Redis** backends
+- Architect & build **multi-tenant SaaS platforms**
+- Develop **NestJS + PostgreSQL + Redis** backends
 - Build modern **React / Next.js** frontends
 - Create **admin dashboards, CRMs, ERPs & booking systems**
 - Performance tuning, DevOps & CI/CD automation
@@ -18,23 +18,6 @@ Building scalable SaaS platforms, admin portals & APIs
 - Founder of **ACKPlus Solutions Pvt. Ltd.**  
 - Built production apps for **healthcare, salons, marketplaces, email tooling & booking systems**  
 - Laravel Certified | React | NestJS | PostgreSQL  
-
----
-
-### 🔥 Featured Projects
-*(Replace with your real repo links once ready)*
-
-- **NestJS SaaS Starter**  
-  Multi-tenant backend boilerplate with auth, roles, TypeORM & Redis  
-  🔗 https://github.com/ckhandla94/your-nestjs-saas-repo  
-
-- **React Admin Dashboard**  
-  Modern admin UI with role-based access & analytics  
-  🔗 https://github.com/ckhandla94/your-react-admin-repo  
-
-- **Email Deliverability Tool**  
-  Inbox placement, spam checks & email preview system  
-  🔗 https://github.com/ckhandla94/your-email-tool-repo  
 
 ---
 
@@ -55,4 +38,4 @@ Building scalable SaaS platforms, admin portals & APIs
 
 ---
 
-> *I specialize in building production-ready SaaS products and long-term partnerships.*
+> *I specialize in building production-ready SaaS products and long-term engineering partnerships.*
