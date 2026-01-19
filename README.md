@@ -17,7 +17,36 @@ Building scalable SaaS platforms, admin portals & APIs
 - 12+ years of professional development experience  
 - Founder of **ACKPlus Solutions Pvt. Ltd.**  
 - Built production apps for **healthcare, salons, marketplaces, email tooling & booking systems**  
-- Laravel Certified | React | NestJS | PostgreSQL  
+- **Laravel Certified Developer**  
+  🔗 https://verifier.certificationforlaravel.org/4176d86f-d21a-4c2c-a1b9-c2298d7c863d  
+
+---
+
+### 🔥 Open Source & Public Projects
+
+- **Nest + React + Next.js Monorepo Starter**  
+  Full-stack production boilerplate (NestJS API + Next.js Web + React Admin)  
+  🔗 https://github.com/ack-solutions/nest-react-next  
+
+- **React TanStack Data Table**  
+  Reusable table component with sorting, filtering & pagination  
+  🔗 https://github.com/ack-solutions/react-tanstack-data-table  
+
+- **NestJS File Storage Module**  
+  Unified file upload system (local, S3, MinIO) for NestJS  
+  🔗 https://github.com/ack-solutions/nest-file-storage  
+
+- **NestJS Auth Module**  
+  Multi-guard authentication system with JWT, roles & permissions  
+  🔗 https://github.com/ack-solutions/nest-auth  
+
+- **NestJS Seeder**  
+  Database seeding framework for TypeORM + NestJS  
+  🔗 https://github.com/ack-solutions/nest-seeder  
+
+- **Docker GUI**  
+  Web-based interface to manage Docker containers & services  
+  🔗 https://github.com/ack-solutions/docker-gui  
 
 ---
 
